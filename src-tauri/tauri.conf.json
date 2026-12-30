@@ -1,0 +1,40 @@
+{
+  "productName": "rustn8n",
+  "version": "1.0.0",
+  "identifier": "com.rustn8n.desktop",
+  "build": {
+    "frontendDist": "../dist"
+  },
+  "plugins": {},
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "rustn8n - n8n Desktop Manager",
+        "label": "main",
+        "width": 900,
+        "height": 640,
+        "resizable": true,
+        "url": "index.html"
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": ["resources/node.exe"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      }
+    }
+  },
+  "plugins": {}
+}

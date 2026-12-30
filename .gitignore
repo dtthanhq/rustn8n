@@ -1,0 +1,28 @@
+# Rust build
+target/
+**/target/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Tauri dev artifacts
+src-tauri/target/
+dist/
+
+# Logs
+*.log
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# EXE file trong repo (nên dùng GitHub Releases thay)
+# rustn8n_1.0.0_x64-setup.exe

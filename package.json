@@ -1,0 +1,26 @@
+{
+  "name": "rustn8n",
+  "version": "1.0.0",
+  "description": "n8n Desktop Manager — Rust + Tauri 2",
+  "main": "index.js",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "keywords": [
+    "n8n",
+    "desktop",
+    "tauri",
+    "rust"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
